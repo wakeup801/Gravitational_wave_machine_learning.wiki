@@ -1,1 +1,1 @@
-I am looking for noise model to generate modelling noise as close to real noise as possible.
+I am looking for noise model to generate simulated noise as close to real noise as possible.
