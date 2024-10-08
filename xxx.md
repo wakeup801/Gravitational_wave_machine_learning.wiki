@@ -6,7 +6,7 @@ Configuration files
 ``/config_files``, which resides in the same directory as the
 ``generate_samples.py`` script.
 
-.. note::
+note::
    As briefly mentioned in the introduction, the scripts in this repository
    were written primarily with the goal of using the generated samples for 
    a machine learning application.
